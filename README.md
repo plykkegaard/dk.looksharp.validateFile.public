@@ -2,6 +2,12 @@
 
 ValidateFile is a **.NET 11 Razor Pages + MVC application** for validating, transforming, and processing **EDIFACT and XML documents** (OIOUBL, OIOXML, PEPPOL BIS, cXML, xCBL, NemKonto). It provides a modular validation pipeline with schema validation, Schematron business rules, and XSLT presentation transforms. All six solution projects target .NET 11.
 
+## Public URL and search visibility
+
+The new site defaults to `https://preview.validatefile.dk`. Set the environment variable `VALIDATEFILE_SiteConfiguration__BaseUrl` to the deployment's public HTTP(S) origin (without a path) to override it. Canonical and social URLs, structured data, `/sitemap.xml`, and `/robots.txt` use this origin rather than the request host. The sitemap's page list and dates are maintained in `ValidateFile/wwwroot/sitemap.xml`; its locations are rewritten for the configured origin when served.
+
+Search crawlers, including generative-search crawlers, can access public pages. The robots policy blocks selected training and scraping crawlers, but compliance depends on each crawler and does not guarantee indexing or citation. After moving the new site to `https://validatefile.dk`, set the production origin and configure a permanent Cloudflare redirect from preview to matching production paths, preserving query strings. Keep preview DNS and TLS active for the redirects.
+
 ## Key Attribution
 
 - **OIOUBL parser, schemas, schematron validation, and stylesheets** are derived from the OpeneBusiness repository at https://git.erst.dk/openebusiness
