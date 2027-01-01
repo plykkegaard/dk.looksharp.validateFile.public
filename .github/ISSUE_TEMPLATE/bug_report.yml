@@ -12,7 +12,7 @@ body:
         Please provide enough information to help us reproduce the issue.
 
         **Important:** Do not include confidential business documents,
-        personal information, credentials, or other sensitive data.
+        personal information, credentials, or otherwise sensitive data.
 
   - type: dropdown
     id: document-format
