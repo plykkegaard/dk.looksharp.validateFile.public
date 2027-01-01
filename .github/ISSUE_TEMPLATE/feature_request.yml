@@ -1,0 +1,59 @@
+name: Feature Request
+description: Suggest a new feature or improvement for ValidateFile
+title: "[Feature]: "
+labels: ["enhancement"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve ValidateFile!
+
+        Feature requests and suggestions are always welcome.
+        ValidateFile is a free, independently maintained service,
+        so implementation cannot be guaranteed.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Request category
+      description: What kind of improvement would you like?
+      options:
+        - New document type
+        - New document format or version
+        - Schema validation
+        - Schematron validation
+        - HTML stylesheet / document rendering
+        - User interface / usability
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: format
+    attributes:
+      label: Document format
+      description: Which document format does this concern, if applicable?
+      placeholder: "Example: EDIFACT D.96A, Peppol BIS, cXML"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Describe your suggestion
+      placeholder: |
+        What would you like ValidateFile to support or improve?
+        Why would this be useful?
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Additional information
+      description: |
+        Optional links to specifications, schemas, Schematron rules,
+        stylesheets, examples, or other relevant documentation.
+    validations:
+      required: false
