@@ -109,29 +109,12 @@ dotnet run --project ValidateFile
 dotnet test
 ```
 
-## Documentation
-
-### Configuration Pattern
-- **[IOptionsSnapshot Migration Guide](Documentation/IOptionsSnapshot-Migration-Guide.md)** - How to use runtime-reloadable configuration
-- **[Refactoring Summary](Documentation/IOptionsSnapshot-Refactoring-Summary.md)** - Complete change log for IOptionsSnapshot refactoring
-
-## Upload API
-
-### POST `/Home/UploadFile`
-
-Form field:
-
-```text
-file: <binary>
-```
-
-Response content depends on `Accept` header:
-- `text/html` → rendered HTML from stylesheet transform
-- `application/json` → structured validation details
-
 ## License
 
-Independent project by [Peter Lykkegaard](mailto:support@example.com).
+Independent project by [Peter Lykkegaard](mailto:plykkegaard@gmail.com).
+
+GNU GENERAL PUBLIC LICENSE - GPLv3, Juni 2007
+Clarifies international legal language, adds explicit patent grants, and prohibits "tivoization" (hardware restrictions that prevent users from running modified versions of the software).
 
 ---
 
