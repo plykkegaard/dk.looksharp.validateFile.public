@@ -39,6 +39,28 @@ body:
       required: false
 
   - type: textarea
+    id: format-specification
+    attributes:
+      label: Official format specification
+      description: |
+        If requesting a new document format, is it based on a
+        publicly documented standard or an official specification?
+
+        Please provide a link to the specification, governing
+        organization, XSD, DTD, or other relevant documentation.
+
+        Organization-specific or proprietary formats can also
+        be suggested, but preference is given to formats that
+        can be supported generically.
+      placeholder: |
+        Example:
+        Standard: Peppol BIS Billing 3.0
+        Organization: OpenPeppol
+        Specification: https://docs.peppol.eu/
+    validations:
+      required: false
+
+  - type: textarea
     id: description
     attributes:
       label: Describe your suggestion
