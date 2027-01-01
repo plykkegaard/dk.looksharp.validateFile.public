@@ -121,6 +121,5 @@ Clarifies international legal language, adds explicit patent grants, and prohibi
 **Last Updated:** December 2, 2026\
 **Application Version:** 0.6.0\
 **Framework Version:** .NET 11 (all six solution projects)\
-**Build Status:** [![Build](https://github.com/plykkegaard/dk.looksharp.validateFile/workflows/Build/badge.svg)](https://github.com/plykkegaard/dk.looksharp.validateFile/actions)
 
 
