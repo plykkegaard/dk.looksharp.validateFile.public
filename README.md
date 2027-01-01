@@ -114,7 +114,8 @@ dotnet test
 Independent project by [Peter Lykkegaard](mailto:plykkegaard@gmail.com).
 
 GNU GENERAL PUBLIC LICENSE - GPLv3, Juni 2007
-Clarifies international legal language, adds explicit patent grants, and prohibits "tivoization" (hardware restrictions that prevent users from running modified versions of the software).
+Clarifies international legal language, adds explicit patent grants, and prohibits "tivoization" 
+(hardware restrictions that prevent users from running modified versions of the software).
 
 ---
 
