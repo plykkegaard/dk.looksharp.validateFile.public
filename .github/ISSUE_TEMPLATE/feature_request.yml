@@ -39,6 +39,16 @@ body:
       required: false
 
   - type: textarea
+    id: description
+    attributes:
+      label: Describe your suggestion
+      placeholder: |
+        What would you like ValidateFile to support or improve?
+        Why would this be useful?
+    validations:
+      required: true
+
+  - type: textarea
     id: format-specification
     attributes:
       label: Official format specification
@@ -59,16 +69,6 @@ body:
         Specification: https://docs.peppol.eu/
     validations:
       required: false
-
-  - type: textarea
-    id: description
-    attributes:
-      label: Describe your suggestion
-      placeholder: |
-        What would you like ValidateFile to support or improve?
-        Why would this be useful?
-    validations:
-      required: true
 
   - type: textarea
     id: references
